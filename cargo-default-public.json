@@ -1,0 +1,112 @@
+[
+  {
+    "sku": "SKU-01",
+    "kind": "carton",
+    "L": 0.795,
+    "W": 0.14,
+    "H": 0.68,
+    "weight": 3.8,
+    "qtyCNTR1": 200,
+    "qtyCNTR2": 0
+  },
+  {
+    "sku": "SKU-02",
+    "kind": "carton",
+    "L": 0.77,
+    "W": 0.1,
+    "H": 0.555,
+    "weight": 3.2,
+    "qtyCNTR1": 200,
+    "qtyCNTR2": 0
+  },
+  {
+    "sku": "SKU-03",
+    "kind": "carton",
+    "L": 0.735,
+    "W": 0.135,
+    "H": 0.635,
+    "weight": 4.9,
+    "qtyCNTR1": 200,
+    "qtyCNTR2": 0
+  },
+  {
+    "sku": "SKU-04",
+    "kind": "carton",
+    "L": 0.755,
+    "W": 0.26,
+    "H": 0.17,
+    "weight": 5.3,
+    "qtyCNTR1": 35,
+    "qtyCNTR2": 165
+  },
+  {
+    "sku": "SKU-05",
+    "kind": "carton",
+    "L": 0.79,
+    "W": 0.23,
+    "H": 0.153,
+    "weight": 7.2,
+    "qtyCNTR1": 1,
+    "qtyCNTR2": 184
+  },
+  {
+    "sku": "SKU-06",
+    "kind": "carton",
+    "L": 0.628,
+    "W": 0.41,
+    "H": 0.295,
+    "weight": 2.7,
+    "qtyCNTR1": 200,
+    "qtyCNTR2": 0
+  },
+  {
+    "sku": "SKU-07",
+    "kind": "carton",
+    "L": 0.545,
+    "W": 0.11,
+    "H": 0.38,
+    "weight": 3.3,
+    "qtyCNTR1": 11,
+    "qtyCNTR2": 0
+  },
+  {
+    "sku": "SKU-08",
+    "kind": "carton",
+    "L": 0.93,
+    "W": 0.12,
+    "H": 0.19,
+    "weight": 5.5,
+    "qtyCNTR1": 6,
+    "qtyCNTR2": 0
+  },
+  {
+    "sku": "SKU-09",
+    "kind": "carton",
+    "L": 0.82,
+    "W": 0.11,
+    "H": 0.495,
+    "weight": 12.2,
+    "qtyCNTR1": 100,
+    "qtyCNTR2": 0
+  },
+  {
+    "sku": "SKU-10",
+    "kind": "carton",
+    "L": 0.97,
+    "W": 0.2,
+    "H": 0.2,
+    "weight": 3.2,
+    "qtyCNTR1": 200,
+    "qtyCNTR2": 0
+  },
+  {
+    "sku": "SKU-11",
+    "kind": "carton",
+    "L": 0.88,
+    "W": 0.15,
+    "H": 0.2,
+    "weight": 3.5,
+    "qtyCNTR1": 6,
+    "qtyCNTR2": 0
+  }
+]
